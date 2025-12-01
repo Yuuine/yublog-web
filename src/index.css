@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-white text-black;
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+@layer components {
+    .logo-text {
+        font-family: 'Dancing Script', cursive;
+        font-weight: 700;
+    }
+
+    .logo-nav {
+        font-family: 'Dancing Script', cursive;
+        font-weight: 700;
+        font-size: 1.75rem;
+    }
+
+    /* 导航栏当前页高亮（仅下划线，无颜色） */
+    .nav-active {
+        @apply relative font-semibold;
+    }
+
+    .nav-active::after {
+        content: '';
+        @apply absolute bottom-[-6px] left-0 w-full h-0.5 bg-black;
+    }
+
+    /* 强制保证所有悬停效果生效 */
+    .hover-effect:hover {
+        @apply opacity-70;
+    }
+}
