@@ -7,7 +7,7 @@ import router from './router'
 //引入Element Plus组件库
 import ElementPlus from 'element-plus'
 import 'element-plus/dist/index.css'
-import './index.css'
+import './styles/home.css'
 
 //创建应用实例
 const app = createApp(App)

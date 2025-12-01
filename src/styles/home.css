@@ -37,9 +37,4 @@
         content: '';
         @apply absolute bottom-[-6px] left-0 w-full h-0.5 bg-black;
     }
-
-    /* 强制保证所有悬停效果生效 */
-    .hover-effect:hover {
-        @apply opacity-70;
-    }
 }
