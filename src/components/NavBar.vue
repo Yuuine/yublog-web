@@ -23,16 +23,19 @@
 
       <!-- Login -->
       <div>
-        <button v-if="!loggedIn" @click="goLogin" class="px-5 py-2 border border-brand text-brand rounded-lg font-medium hover:bg-brand hover:text-white">
+        <button v-if="!loggedIn" @click="goLogin"
+                class="px-5 py-2 border border-brand text-brand rounded-lg font-medium hover:bg-brand hover:text-white">
           登录
         </button>
 
         <div v-else class="relative">
-          <button @click="dropdown = !dropdown" class="w-9 h-9 rounded-full bg-brand/10 flex items-center justify-center text-brand font-semibold text-lg ring-2 ring-brand/20">
+          <button @click="dropdown = !dropdown"
+                  class="w-9 h-9 rounded-full bg-brand/10 flex items-center justify-center text-brand font-semibold text-lg ring-2 ring-brand/20">
             Y
           </button>
 
-          <div v-if="dropdown" class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-100 py-2">
+          <div v-if="dropdown"
+               class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-100 py-2">
             <RouterLink to="/dashboard" class="block px-4 py-2 hover:bg-gray-50">
               个人中心
             </RouterLink>
@@ -55,7 +58,8 @@
           </svg>
         </button>
 
-        <div v-if="mobileMenuOpen" class="absolute top-16 left-0 right-0 bg-white shadow-lg border-b border-gray-100 py-4 px-6">
+        <div v-if="mobileMenuOpen"
+             class="absolute top-16 left-0 right-0 bg-white shadow-lg border-b border-gray-100 py-4 px-6">
           <RouterLink to="/" class="block py-2 text-lg" :class="linkClass('/')">首页</RouterLink>
           <RouterLink to="/tutorials" class="block py-2 text-lg" :class="linkClass('/tutorials')">教程</RouterLink>
           <RouterLink to="/rag" class="block py-2 text-lg" :class="linkClass('/rag')">RAG</RouterLink>
@@ -95,14 +99,10 @@ function linkClass(path: string) {
 
 <style scoped>
 .text-brand {
-  color: #3b82f6;
+  color: #3b82f6
 }
 
 .border-brand {
   border-color: #3b82f6;
-}
-
-.bg-brand {
-  background-color: #3b82f6;
 }
 </style>
